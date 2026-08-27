@@ -14,5 +14,8 @@ int main(int argc, char **argv) {
   printf("Computer Engineering\n");
   printf("attempt like 3\n");
 
+  printf("Chris Nguyen\n");
+  printf("Computer Science\n");
+
   return 0;
 }
